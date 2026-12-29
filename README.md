@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Pixel art character sheet. Matías Inchauspe, class software engineer, guild La Fragua. Tools: Yunque, Crisol, Tenaza, Buril and Fragua." width="640">
+  <img src="assets/banner.svg" alt="Pixel art of a yellow blacksmith hammering hot iron on an anvil, under a sign that reads Matías Inchauspe, La Fragua." width="640">
 </p>
 
 # Hi, I'm Matías Inchauspe
