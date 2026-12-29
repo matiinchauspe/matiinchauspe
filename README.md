@@ -4,7 +4,8 @@
 
 # Hi, I'm Matías Inchauspe
 
-Software engineer. I build open-source tools for running coding agents without handing them the keys.
+Senior software engineer with 12+ years building web and mobile products. I build open-source tools
+for running coding agents without handing them the keys.
 
 ## La Fragua
 
